@@ -95,11 +95,6 @@
 
     <text x="36" y="646" text-anchor="end" fill="#52514c">25</text>
     <text x="60" y="646"><tspan fill="#c96442">- </tspan><tspan fill="#e8e6dc">Markdown as the base layer: prompts, docs, and model</tspan></text>
-
-    <text x="36" y="670" text-anchor="end" fill="#52514c">26</text>
-    <text x="60" y="670"><tspan fill="#e8e6dc">  reasoning all live there.</tspan></text>
-
-    <text x="36" y="694" text-anchor="end" fill="#52514c">27</text>
-    <text x="60" y="694"><tspan fill="#83827d">Shelf: </tspan><tspan fill="#8a9a6b" font-style="italic">*DDIA*</tspan><tspan fill="#83827d">, </tspan><tspan fill="#8a9a6b" font-style="italic">*The Mythical Man-Month*</tspan></text>
+    
   </g>
 </svg>
