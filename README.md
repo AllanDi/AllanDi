@@ -6,7 +6,7 @@
 
 **Education:** postgrad in AI Engineering (Impacta), B.Sc. in Computer Science (FAM)
 
-**Certifications:** Devin Certified (Cognition, 2026), Azure Developer Associate AZ-204 (2025–2026)
+**Certification:** Devin Certified (Cognition, 2026)
 
 > One protocol understood fully beats ten half-wired.
 
