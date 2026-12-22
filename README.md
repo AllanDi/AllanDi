@@ -1,12 +1,12 @@
-<img src="./profile-card.svg" alt="Allan D. R. Silva. Mid-level software engineer at Santander, São Paulo. Critical payment APIs in Open Finance, on the JVM." width="860">
+<img src="./profile-card.svg" alt="Allan D. R. Silva. Software Engineer II at F1RST (Santander), São Paulo. Critical payment APIs in Open Finance, on the JVM." width="860">
 
 **Now:** Open Finance Payments v5, end to end: mTLS, certificate chains, authorization servers
 
-**Stack:** Java 17, 21 and 25, Spring Boot, Azure (AKS, Container Apps), Kubernetes, Docker
+**Stack:** Java 17, 21 and 25, Spring Boot, microservices, Azure (AKS, Cosmos DB), Jenkins, Docker
 
-**Learning:** postgrad in AI Engineering, with a focus on LLMs, context engineering and agentic workflows
+**Education:** postgrad in AI Engineering (Impacta), B.Sc. in Computer Science (FAM)
 
-**Certified:** Azure AZ-204 and AZ-900, Devin
+**Certifications:** Devin Certified (Cognition, 2026), Azure Developer Associate AZ-204 (2025–2026)
 
 > One protocol understood fully beats ten half-wired.
 
